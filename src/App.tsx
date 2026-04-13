@@ -365,16 +365,23 @@ const Projects = () => {
 
 const Contact = () => {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const { name, email, message } = formData;
     if (!name || !email || !message) return;
-    const subject = encodeURIComponent(`Message de ${name} via MEWI`);
-    const body = encodeURIComponent(`Nom : ${name}\nEmail : ${email}\n\nMessage :\n${message}`);
-    window.location.href = `mailto:contact@mewi.fr?subject=${subject}&body=${body}`;
-    setSubmitted(true);
+    setStatus('sending');
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/william@mewi.studio', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ name, email, message, _subject: `Message de ${name} via MEWI` }),
+      });
+      setStatus(res.ok ? 'sent' : 'error');
+    } catch {
+      setStatus('error');
+    }
   };
 
   return (
@@ -390,15 +397,26 @@ const Contact = () => {
           <p className="text-on-surface-variant mb-10 text-lg">
             Une idée, une collaboration ou juste un mot à partager ? Écrivez-nous !
           </p>
-          {submitted ? (
+          {status === 'sent' ? (
             <div className="text-center py-12">
               <p className="text-2xl font-bold text-tertiary mb-2">Merci !</p>
-              <p className="text-on-surface-variant">Votre client mail devrait s'ouvrir avec le message pré-rempli.</p>
+              <p className="text-on-surface-variant">Votre message a bien été envoyé.</p>
               <button
-                onClick={() => { setSubmitted(false); setFormData({ name: '', email: '', message: '' }); }}
+                onClick={() => { setStatus('idle'); setFormData({ name: '', email: '', message: '' }); }}
                 className="mt-6 text-sm text-tertiary underline hover:no-underline"
               >
                 Envoyer un autre message
+              </button>
+            </div>
+          ) : status === 'error' ? (
+            <div className="text-center py-12">
+              <p className="text-2xl font-bold text-red-600 mb-2">Erreur</p>
+              <p className="text-on-surface-variant">L'envoi a échoué. Réessayez ou contactez-nous directement.</p>
+              <button
+                onClick={() => setStatus('idle')}
+                className="mt-6 text-sm text-tertiary underline hover:no-underline"
+              >
+                Réessayer
               </button>
             </div>
           ) : (
@@ -439,10 +457,11 @@ const Contact = () => {
                 />
               </div>
               <button
-                className="w-full md:w-auto px-12 py-5 bg-tertiary text-white font-bold rounded-full hover:bg-opacity-90 transition-all flex items-center justify-center gap-2 group shadow-lg shadow-tertiary/20"
+                className="w-full md:w-auto px-12 py-5 bg-tertiary text-white font-bold rounded-full hover:bg-opacity-90 transition-all flex items-center justify-center gap-2 group shadow-lg shadow-tertiary/20 disabled:opacity-60"
                 type="submit"
+                disabled={status === 'sending'}
               >
-                Envoyer
+                {status === 'sending' ? 'Envoi...' : 'Envoyer'}
                 <Send className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </button>
             </form>
