@@ -18,20 +18,20 @@ import {
 
 const ANTHOLOGY_WORDS = [
   {
-    word: '"crotte préhistorique"',
+    word: 'crotte préhistorique',
+    type: 'n.f.',
     definition: 'Elle est aussi ancienne que Chauvet ou Lascaux, mais sent très mauvais',
-    color: "bg-primary/20"
   },
   {
-    word: '"fruigo"',
-    definition: 'Le seul fruit qui ne roule pas les jours de grève',
-    color: "bg-secondary/20"
-  },
-  {
-    word: '"départemmental"',
+    word: 'départemmental',
+    type: 'adj.',
     definition: 'Petite route suisse pleine de trous',
-    color: "bg-tertiary/20"
-  }
+  },
+  {
+    word: 'fruigo',
+    type: 'n.m.',
+    definition: 'Le seul fruit qui ne roule pas les jours de grève',
+  },
 ];
 
 const PROJECTS = [
@@ -39,9 +39,7 @@ const PROJECTS = [
     id: 'inktober2024',
     title: 'Inktober 2024',
     description: "L'illustratice Laura Daniel a relevé le défi d'illustrer un mot mêlé par jour durant le mois d'octobre 2024. Les illustrations sont disponibles sur son site",
-    images: [
-      'https://lh3.googleusercontent.com/aida/ADBb0ui5_dAUxIA95fVCq_KOU0d68darzmG22zRbxtWo9UGEj0iWgllbnZS9i1WFJ5sYRmFgoBsacqMAx0qmyutGSEGb-93oib2ybFGyad4D1LwZyzyaVqoAl8HYwtdP5gk8ul-e4VKuGLP-6rFROpsuMQVF2rBYCL777L4CL_qjDWlW8a7Eup7tfK9zZeLA3yXSq5I9VlOd1TA1nSbmkBOMwGLCjO0NsmnaACEWWdD4TpB6QmE5LL0jdbBnFxCp_JOV2WEYRPjOnFt2'
-    ]
+    images: []
   },
   {
     id: 'glossaire',
@@ -61,11 +59,11 @@ const PROJECTS = [
     title: 'Inktober 2025',
     description: "l'illustrateur Dimitri Grangeon a relevé le défi d'illustrer un mot mêlé par jour durant le mois d'octobre 2025",
     images: [
-      'https://lh3.googleusercontent.com/aida/ADBb0uiA0P35KxxUeJMAxva6mh3HEeaMj_cwMmsOB7LsUdUnYQOLtij-AGCNGGrmHoIi4XUYUcMZWHZH2MICFF6IRTaCNsH68MpashsTc7B8hR21E1pSRZpaXptH0E8yh3eUnRGYM09MvIreobO8UDMOA4Sv_mCbukOCvR3EZ9mSQiMgKzXdpmv6e-HQDsPoCK-ehnQbyUiIwY3FNyviJ-Y9HrSzLl7NrENh5duNE_rS8KmFOeKz8HH8Ilw0Jx1xmDzNKJBpkEgDFOF1mA',
-      'https://lh3.googleusercontent.com/aida/ADBb0ugGknVwpGC7EUDe5LpwkCbGdUSr3fwqNkBoGPE8mpsMR2B8LiFbhwAIfw--IGphMiVUmwPPQQGtRv5o2dJRRMDAqTDEq_Ol5eTDeJpHRk9rNfJTFG80Pt37KXRekReW1bpyVeubEzHSG5fUJlZ-lGmUTWyqd0PfIwOFfjmyWtHEEYioJZYjEU998C21BtNqUSlMwSj6tYAQkTtteUGuGtHaSGkEi_k2vJdfMCkr069_cN',
-      'https://lh3.googleusercontent.com/aida/ADBb0uhqNsq_tB8jiLB_Osn8A1FnjAHaCuxkvT2d6A1oIe3q1xCyx9C1AOgXMWJ5pHfR7j-2Gl3VUDEsZL9629ldZIm0DPUmMqPu4QydgX4DNHZ_15Ku0tEsYG5FVjaJoXPA90SrsCkIi29JlUrk_Rifbb8-we00yxcU1DS_Wuyf3Oduya2qb7VCLm4GZQxGQ2geWFIgCm-d-BMRqv_WbpcZwSWYf9MW9JsnUngoZy_DR--CFddlP38X6JojNFpDitOtz4otCyvHAgA99w',
-      'https://lh3.googleusercontent.com/aida/ADBb0ui5fK9IqJbWmBLkIk1FysOBVw30bvT2KM0iVUwskH9Uvg_db3XtiClydI6kMVLdRZWjnKFdjNB2TLsNnPXfoipL7BUJDAzON_mOiKYoRyrevAIvi-3aY_stT07G0bVrSPmTwTAb0dH4GsvevGYm8FxBIu6gVehz_CmiCzKIbPnBieTz0-6Aubn_pfiQNf1grvbUiAcPdRE-Eh2OeIyRXLpvXhYLe1o8trph8a-aSK9BdvEwCEt7IbgHtp3CJfbMbMzFcVUvlzDMwA',
-      'https://lh3.googleusercontent.com/aida/ADBb0uhyan0KfVj2F7C3t6diptVesNC15lxw4wL9KPKHrdPQIDPhYo0H1olVKTVudYkx2N1NgS-PNKWcWS8a7uJXWN5oksEDQCGcRIeiQgCF2T498NIHjXcZ5xVgJh_S3awIW3E7tqm5aD1kxtpoacAn4nRHzKlvn-7V8RrfY-jY8zxiVkJa0XexHLjen9TZspt__Wv9tBJXUlwlegeFpQVNO6KE4Hm8PsB5LBOXyMVxR2-gpXK2dfM7yEMqQ8RQlpfkLEtu0jX7iW63'
+      '/inktober2025-5.png',
+      '/inktober2025-2.png',
+      '/inktober2025-3.png',
+      '/inktober2025-4.png',
+      '/inktober2025-1.png'
     ],
     instagram: 'https://www.instagram.com/mewi.studio/'
   },
@@ -81,8 +79,7 @@ const PROJECTS = [
     title: 'Stations de métro',
     description: 'travail avec les étudiants de l\'école supérieure de design de Villefontaine sur le thème de la station de métro',
     image: 'https://media.licdn.com/dms/image/v2/D4D22AQHCSoqRKya9xQ/feedshare-shrink_2048_1536/B4DZV1cM6PGkAo-/0/1741432082910?e=2147483647&v=beta&t=Qc2C8TuEKJ6VRPEduCerXyp-Ad6thUxM1W65EDGiJCc',
-    tag: 'projet en cours',
-    quote: 'Exploration créative autour de l\'urbanité et du transport.'
+    tag: 'projet en cours'
   }
 ];
 
@@ -106,7 +103,11 @@ const Navbar = () => {
       className="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl shadow-sm border-b border-outline-variant/10"
     >
       <div className="flex justify-start items-center px-6 py-3 max-w-7xl mx-auto">
-        <div className="font-bold text-2xl tracking-tighter text-on-surface">MEWI</div>
+        <img
+          alt="MEWI"
+          className="h-10"
+          src="/MEWI_favicon_fond_transparent.png"
+        />
       </div>
     </motion.nav>
   );
@@ -154,31 +155,35 @@ const Concept = () => {
   };
 
   return (
-    <section className="py-24 bg-[#FAFAF7] px-6 lg:px-12">
-      <div className="max-w-6xl mx-auto">
-        <motion.div 
-          initial={{ y: 50, opacity: 0 }}
-          whileInView={{ y: 0, opacity: 1 }}
-          viewport={{ once: true }}
-          className="mb-20 md:w-2/3"
-        >
-          <h2 className="font-headline text-4xl md:text-5xl font-bold text-on-surface mb-8 leading-tight">
-            Et si les « erreurs » de langage recelaient des trésors ?
-          </h2>
-          <div className="text-lg md:text-xl text-on-surface-variant leading-relaxed space-y-6">
-            <p>
-              MEWI explore et met en valeur les mots singuliers que les enfants inventent lorsqu'ils apprennent à parler. 
-              Ces « erreurs » de prononciation, loin d'être de simples maladresses, deviennent des passerelles vers un imaginaire foisonnant. 
-              Elles sont l'expression d'une créativité pure, où chaque mot valise, chaque chimère, se mue en concept à part entière, riche de sens et de poésie.
-            </p>
-            <p>
-              S'inspirant de l'esprit de l'Oulipo, MEWI transforme ces accidents heureux en récits, en jeux littéraires et en illustrations. 
-              Une invitation à porter un regard neuf et émerveillé sur la richesse de nos premiers mots.
-            </p>
-          </div>
-        </motion.div>
+    <>
+      <section className="py-24 bg-[#FAFAF7] px-6 lg:px-12">
+        <div className="max-w-6xl mx-auto">
+          <motion.div
+            initial={{ y: 50, opacity: 0 }}
+            whileInView={{ y: 0, opacity: 1 }}
+            viewport={{ once: true }}
+            className="md:w-2/3"
+          >
+            <h2 className="font-headline text-4xl md:text-5xl font-bold text-on-surface mb-8 leading-tight">
+              Et si les « erreurs » de langage recelaient des trésors ?
+            </h2>
+            <div className="text-lg md:text-xl text-on-surface-variant leading-relaxed space-y-6">
+              <p>
+                MEWI explore et met en valeur les mots singuliers que les enfants inventent lorsqu'ils apprennent à parler.
+                Ces « erreurs » de prononciation, loin d'être de simples maladresses, deviennent des passerelles vers un imaginaire foisonnant.
+                Elles sont l'expression d'une créativité pure, où chaque mot valise, chaque chimère, se mue en concept à part entière, riche de sens et de poésie.
+              </p>
+              <p>
+                S'inspirant de l'esprit de l'Oulipo, MEWI transforme ces accidents heureux en récits, en jeux littéraires et en illustrations.
+                Une invitation à porter un regard neuf et émerveillé sur la richesse de nos premiers mots.
+              </p>
+            </div>
+          </motion.div>
+        </div>
+      </section>
 
-        <div className="mt-32 bg-[#FBBC46] -mx-6 lg:-mx-12 px-6 lg:px-12 py-24 rounded-[4rem] shadow-inner">
+      <section className="bg-[#FBBC46] py-24 px-6 lg:px-12">
+        <div className="max-w-6xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
             <div className="max-w-xl">
               <span className="text-on-surface font-bold tracking-[0.2em] uppercase text-xs mb-3 block opacity-60">Spécimens</span>
@@ -187,37 +192,34 @@ const Concept = () => {
               </h2>
             </div>
           </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
+
+          <div className="bg-white rounded-[2.5rem] shadow-2xl shadow-black/10 overflow-hidden divide-y divide-black/[0.06]">
             {ANTHOLOGY_WORDS.map((item, idx) => (
-              <motion.div 
+              <motion.div
                 key={idx}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0, x: -20 }}
+                whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: idx * 0.15, duration: 0.6 }}
-                className="flex h-full"
+                transition={{ delay: idx * 0.08, duration: 0.5 }}
+                className="px-8 md:px-12 py-7 md:py-9 hover:bg-black/[0.02] transition-colors duration-300"
               >
-                <div className="bg-white p-10 md:p-12 rounded-[2.5rem] w-full flex flex-col border border-black/5 relative overflow-hidden group shadow-2xl shadow-black/10 hover:shadow-black/20 transition-all duration-500 hover:-translate-y-2">
-                  <div className="mb-8">
-                    <h3 className="font-headline text-2xl md:text-3xl font-extrabold text-on-surface leading-[1.1] break-words hyphens-auto">
-                      {item.word}
-                    </h3>
-                  </div>
-                  <div className="mt-auto pt-6 border-t border-black/5">
-                    <p className="text-base md:text-lg text-on-surface-variant font-medium italic leading-relaxed pl-0">
-                      <span className="text-[#FBBC46] text-2xl font-serif leading-none mr-2">«</span>
-                      {item.definition}
-                      <span className="text-[#FBBC46] text-2xl font-serif leading-none ml-2">»</span>
-                    </p>
-                  </div>
+                <div className="flex flex-col md:flex-row md:items-baseline gap-1 md:gap-4">
+                  <h3 className="font-headline text-xl md:text-2xl font-extrabold text-on-surface leading-tight shrink-0">
+                    {item.word}
+                  </h3>
+                  <span className="text-xs tracking-wide text-on-surface-variant/60 font-medium italic">
+                    {item.type}
+                  </span>
                 </div>
+                <p className="mt-2 text-base md:text-lg text-on-surface-variant leading-relaxed pl-0 md:pl-0">
+                  {item.definition}
+                </p>
               </motion.div>
             ))}
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 };
 
@@ -239,46 +241,58 @@ const ProjectCarousel = ({ project }: { project: any }) => {
           <h3 className="text-2xl font-bold text-white font-headline">{project.title}</h3>
           <div className="h-px flex-grow mx-8 bg-white/20 hidden md:block"></div>
           {project.instagram && (
-            <a 
-              href={project.instagram} 
-              target="_blank" 
+            <a
+              href={project.instagram}
+              target="_blank"
               rel="noopener noreferrer"
-              className="text-sm font-bold text-white hover:text-primary transition-colors flex items-center gap-2 group"
+              className="text-sm font-bold text-white hover:text-primary transition-colors hidden md:flex items-center gap-2 group"
             >
-              Voir la suite sur Instagram 
+              Voir la suite sur Instagram
               <Instagram className="w-4 h-4 group-hover:scale-110 transition-transform" />
             </a>
           )}
         </div>
         <p className="text-white/70 max-w-2xl">{project.description}</p>
       </div>
-      
+
       <div className="relative">
-        <div 
+        <div
           ref={scrollRef}
           onScroll={handleScroll}
           className="flex gap-6 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-4"
         >
           {project.images.map((img: string, idx: number) => (
             <div key={idx} className="min-w-[320px] md:min-w-[450px] aspect-[4/5] snap-center">
-              <img 
-                alt={`${project.title} ${idx + 1}`} 
-                className="w-full h-full object-cover rounded-2xl shadow-2xl" 
+              <img
+                alt={`${project.title} ${idx + 1}`}
+                className="w-full h-full object-cover rounded-2xl shadow-2xl"
                 src={img}
                 referrerPolicy="no-referrer"
               />
             </div>
           ))}
         </div>
-        
+
         <div className="flex justify-center gap-2 mt-6">
           {project.images.map((_: any, i: number) => (
-            <div 
-              key={i} 
-              className={`w-2 h-2 rounded-full transition-all duration-300 ${i === activeIndex ? 'bg-white w-4' : 'bg-white/30'}`} 
+            <div
+              key={i}
+              className={`w-2 h-2 rounded-full transition-all duration-300 ${i === activeIndex ? 'bg-white w-4' : 'bg-white/30'}`}
             />
           ))}
         </div>
+
+        {project.instagram && (
+          <a
+            href={project.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-bold text-white hover:text-primary transition-colors flex md:hidden items-center gap-2 group mt-6 justify-center"
+          >
+            Voir la suite sur Instagram
+            <Instagram className="w-4 h-4 group-hover:scale-110 transition-transform" />
+          </a>
+        )}
       </div>
     </div>
   );
@@ -305,11 +319,13 @@ const FeaturedProject = ({ project }: { project: any }) => {
             </span>
           </div>
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent rounded-3xl flex flex-col justify-end p-8 md:p-12">
-          <p className="text-white text-lg md:text-xl font-medium max-w-lg leading-relaxed">
-            {project.quote}
-          </p>
-        </div>
+        {project.quote && (
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent rounded-3xl flex flex-col justify-end p-8 md:p-12">
+            <p className="text-white text-lg md:text-xl font-medium max-w-lg leading-relaxed">
+              {project.quote}
+            </p>
+          </div>
+        )}
       </div>
     </div>
   );
@@ -325,15 +341,20 @@ const Projects = () => {
           viewport={{ once: true }}
           className="font-headline text-4xl md:text-5xl font-bold text-white mb-20"
         >
-          Ce qui a déjà pris vie
+          Projets
         </motion.h2>
 
         {PROJECTS.map((project) => (
           <div key={project.id}>
-            {project.images ? (
+            {project.images && project.images.length > 0 ? (
               <ProjectCarousel project={project} />
-            ) : (
+            ) : project.image ? (
               <FeaturedProject project={project} />
+            ) : (
+              <div className="mb-12">
+                <h3 className="text-2xl font-bold text-white font-headline mb-4">{project.title}</h3>
+                <p className="text-white/70 max-w-2xl">{project.description}</p>
+              </div>
             )}
           </div>
         ))}
@@ -343,10 +364,23 @@ const Projects = () => {
 };
 
 const Contact = () => {
+  const [formData, setFormData] = useState({ name: '', email: '', message: '' });
+  const [submitted, setSubmitted] = useState(false);
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const { name, email, message } = formData;
+    if (!name || !email || !message) return;
+    const subject = encodeURIComponent(`Message de ${name} via MEWI`);
+    const body = encodeURIComponent(`Nom : ${name}\nEmail : ${email}\n\nMessage :\n${message}`);
+    window.location.href = `mailto:contact@mewi.fr?subject=${subject}&body=${body}`;
+    setSubmitted(true);
+  };
+
   return (
     <section className="py-24 bg-primary-container px-6">
       <div className="max-w-4xl mx-auto">
-        <motion.div 
+        <motion.div
           initial={{ scale: 0.95, opacity: 0 }}
           whileInView={{ scale: 1, opacity: 1 }}
           viewport={{ once: true }}
@@ -356,41 +390,63 @@ const Contact = () => {
           <p className="text-on-surface-variant mb-10 text-lg">
             Une idée, une collaboration ou juste un mot à partager ? Écrivez-nous !
           </p>
-          <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div className="space-y-2">
-                <label className="text-sm font-semibold text-tertiary">Nom</label>
-                <input 
-                  className="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary/40 py-4 px-6 text-on-surface placeholder:text-zinc-400 transition-all" 
-                  placeholder="Prénom Nom" 
-                  type="text" 
-                />
+          {submitted ? (
+            <div className="text-center py-12">
+              <p className="text-2xl font-bold text-tertiary mb-2">Merci !</p>
+              <p className="text-on-surface-variant">Votre client mail devrait s'ouvrir avec le message pré-rempli.</p>
+              <button
+                onClick={() => { setSubmitted(false); setFormData({ name: '', email: '', message: '' }); }}
+                className="mt-6 text-sm text-tertiary underline hover:no-underline"
+              >
+                Envoyer un autre message
+              </button>
+            </div>
+          ) : (
+            <form className="space-y-6" onSubmit={handleSubmit}>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="space-y-2">
+                  <label className="text-sm font-semibold text-tertiary">Nom</label>
+                  <input
+                    className="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary/40 py-4 px-6 text-on-surface placeholder:text-zinc-400 transition-all"
+                    placeholder="Prénom Nom"
+                    type="text"
+                    required
+                    value={formData.name}
+                    onChange={(e) => setFormData(prev => ({ ...prev, name: e.target.value }))}
+                  />
+                </div>
+                <div className="space-y-2">
+                  <label className="text-sm font-semibold text-tertiary">Email</label>
+                  <input
+                    className="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary/40 py-4 px-6 text-on-surface placeholder:text-zinc-400 transition-all"
+                    placeholder="votre@email.com"
+                    type="email"
+                    required
+                    value={formData.email}
+                    onChange={(e) => setFormData(prev => ({ ...prev, email: e.target.value }))}
+                  />
+                </div>
               </div>
               <div className="space-y-2">
-                <label className="text-sm font-semibold text-tertiary">Email</label>
-                <input 
-                  className="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary/40 py-4 px-6 text-on-surface placeholder:text-zinc-400 transition-all" 
-                  placeholder="votre@email.com" 
-                  type="email" 
+                <label className="text-sm font-semibold text-tertiary">Message</label>
+                <textarea
+                  className="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary/40 py-4 px-6 text-on-surface placeholder:text-zinc-400 transition-all"
+                  placeholder="Dites-nous tout..."
+                  rows={5}
+                  required
+                  value={formData.message}
+                  onChange={(e) => setFormData(prev => ({ ...prev, message: e.target.value }))}
                 />
               </div>
-            </div>
-            <div className="space-y-2">
-              <label className="text-sm font-semibold text-tertiary">Message</label>
-              <textarea 
-                className="w-full bg-surface-container-low border-none rounded-xl focus:ring-2 focus:ring-primary/40 py-4 px-6 text-on-surface placeholder:text-zinc-400 transition-all" 
-                placeholder="Dites-nous tout..." 
-                rows={5}
-              />
-            </div>
-            <button 
-              className="w-full md:w-auto px-12 py-5 bg-tertiary text-white font-bold rounded-full hover:bg-opacity-90 transition-all flex items-center justify-center gap-2 group shadow-lg shadow-tertiary/20" 
-              type="submit"
-            >
-              Envoyer
-              <Send className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-            </button>
-          </form>
+              <button
+                className="w-full md:w-auto px-12 py-5 bg-tertiary text-white font-bold rounded-full hover:bg-opacity-90 transition-all flex items-center justify-center gap-2 group shadow-lg shadow-tertiary/20"
+                type="submit"
+              >
+                Envoyer
+                <Send className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+              </button>
+            </form>
+          )}
         </motion.div>
       </div>
     </section>
