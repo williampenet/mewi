@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Open Sans", sans-serif;
+  
+  --color-primary: #f298c0;
+  --color-primary-container: #f298c0;
+  --color-on-primary-container: #601e41;
+  --color-secondary: #fbbc46;
+  --color-on-secondary-fixed: #473000;
+  --color-tertiary: #362783;
+  --color-tertiary-fixed: #ffffff;
+  --color-surface: #f7f7f4;
+  --color-on-surface: #2d2f2d;
+  --color-on-surface-variant: #5a5c5a;
+  --color-surface-container-low: #f0f1ee;
+  --color-outline-variant: #acadab;
+}
+
+@layer base {
+  body {
+    @apply bg-surface font-sans text-on-surface;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.poetry-chip {
+  transform: rotate(-1.5deg);
+}
