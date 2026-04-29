@@ -46,11 +46,11 @@ const PROJECTS = [
     title: 'Le Glossaire des mômes',
     description: 'jeu de définitions et devinettes basés sur les mots inventés par les enfants. Mise en forme par Mila Paupelard.',
     images: [
-      'https://lh3.googleusercontent.com/aida/ADBb0ui5_dAUxIA95fVCq_KOU0d68darzmG22zRbxtWo9UGEj0iWgllbnZS9i1WFJ5sYRmFgoBsacqMAx0qmyutGSEGb-93oib2ybFGyad4D1LwZyzyaVqoAl8HYwtdP5gk8ul-e4VKuGLP-6rFROpsuMQVF2rBYCL777L4CL_qjDWlW8a7Eup7tfK9zZeLA3yXSq5I9VlOd1TA1nSbmkBOMwGLCjO0NsmnaACEWWdD4TpB6QmE5LL0jdbBnFxCp_JOV2WEYRPjOnFt2',
-      'https://lh3.googleusercontent.com/aida/ADBb0uia2eSF2X8d8jdKGr5tcir3Ms9E0aJ2f1NmeKmOPAjHm3MibFjmZOzlHCcAkJdNmYdJAlRU2cf48CD7yd-0ZyyN3msWc0HfzlEQQDrDhNcNFI8mvUZbT9mgBjWOSCIraIh08Stgzox3tqG2JhkuWYKNlROiNQYmw6XIwYuC8QWIJhzyZ5Sp3en6Q1Q29s5rPFtikVXB9mIVqxZWEd2ExDPIt4KZOq0lqPEYlevWAa1rOn1iTLPptRkr3hbVG-4wD4LBxaH_V4-X',
-      'https://lh3.googleusercontent.com/aida/ADBb0uigkbWvC-o9HxSBMdCKGAggcbRf0--3ovfSry2UoWQl5j6lJ6Rmaj_1Qkw_TK-IL5OeZcrbQV3ekT8ZZKGiJHwOU7h-zJupDLbaCKftGMmN9e01q0a39Vuc8vn9bnY1oOMBskck32ZZ_4cUtM-yPyGwXbBYmu35ELQKl2pdJgRZtnKTH9nchdwzDaXCDjLtekiu4KfFf9AtyJEtTENEgm6QLuDnhQsaiuzSMjGsedSGZqxZ9Ai0X8LQQq_CQ4bcD7nhX8tAcrKNqQ',
-      'https://lh3.googleusercontent.com/aida/ADBb0ugUXC4TD3leXL9Aagu8ZhbO7gikLNemZbdSV8SSMgvZznV1jEj_5G29xd7BGuoJWS44PgwT0uSWaUy89DAsz9o2r2sDc5myOOYgZaqRsK7sKHl1gHEDA6I1hUO4NjQijcLSMK4LKK-lFC0zJ3LqRnaDIhNLfQFzJszX6hnk0gfYhOYkv6BIhccgZDHGgtoX16lCkoituvi8Vs2KnrVxWM8GWU96HRgMMb_8cKrP-6xUXpxQ3-_gq8-eL_bnZaqxW9DRErgQmYslsw',
-      'https://lh3.googleusercontent.com/aida/ADBb0uh0aCqFE54Dt6v-xVvzKmEJpS0Rjqu3NytB4mikFAVg3s8xROOGC2OHXkkE6d5oHN9WcdRu8n48wi7_PfpuzjVwloLBOT2yWK39K1yebiinTCrFR7rSQSuqZCG4MOt_C_B82neeKCHaOE7f56RrGqQU-1wiZqpa1xjByLCkuVS_lIW13ZiEVqGJotuzrur8GTifriUm0bSP3Uckw2hCO-dcUD0nCC8CZPQUfSQxYOMRdizlA16SrBVrLQ1rlvIRWG4Zauob2a9z'
+      '/mewi-glossaire-departemmental.jpg',
+      '/mewi-glossaire-kebab-demon-hunters.jpg',
+      '/mewi-glossaire-kinder-pruneau.jpg',
+      '/mewi-glossaire-sac-classique.jpg',
+      '/mewi-glossaire-sexion-dacia.jpg'
     ],
     instagram: 'https://www.instagram.com/mewi.studio/'
   },
@@ -71,7 +71,7 @@ const PROJECTS = [
     id: 'recettes',
     title: 'Les Recettes Mêlées',
     description: 'projet culinaire créatif basé sur les mots mêlés. Avec Sonia Ezgulian (cheffe) et Sophie Della Corte (illustratrice)',
-    image: 'https://lh3.googleusercontent.com/aida/ADBb0ujO6fk-OdnAGp8_4T8GQajkkL-o1kO2IOTpfnHU-R0VDm2sxgZUGbfPYfTR92AYlwnCFphBufLD-XpcqU-XWH5eKvxdDAWod59uO5IvELRDmxlIihKc7dQvb6xNMIA-oFSnMlDG2DG111sYtNGd0crkVbNGSwy-bwFSSlsfnzmDD363V4g3mLgtmwdmjBM8XhIyTEefOTIr5ggRsXYWW55hiBw44pLxY3ZV20OlDGtMRMwAZBqO2T-tjODknp1Ugn_zSf5xv_DE',
+    image: '/mewi-esquisse-poissonfane.jpg',
     tag: 'projet en cours'
   },
   {
@@ -106,7 +106,7 @@ const Navbar = () => {
         <img
           alt="MEWI"
           className="h-10"
-          src="/MEWI_favicon_fond_transparent.png"
+          src="/mewi-favicon-m.png"
         />
       </div>
     </motion.nav>
@@ -125,7 +125,7 @@ const Hero = () => {
         <img 
           alt="MEWI logo" 
           className="w-64 md:w-[450px] mb-8 drop-shadow-2xl mx-auto" 
-          src="https://lh3.googleusercontent.com/aida/ADBb0uj-5MDAE-amAc_m9n3IUuHqkmj85-h1wX-iAbirXSijcqrFmCL1e12lkTMCVr4-ABEPkrKxIoN6FJy6dswX7dhrdRjPVHjIeQRhG4UO3IPrS3WqVsEh3a1_Xfm67EKy1LA_rhXyUsjtB1YxuKZeF_gjtqF5JgnjZQ7c2v5WXopPy2EQyBKIGAryUjR0Jw0agoOTpHLqfxoS_i6yB8-H-da-AXtD-mPKLz7X6htpHNlnUXPHekiHe6UZskewSBYWe5NQAvi0pvsVDA"
+          src="/mewi-logo-anime.gif"
           referrerPolicy="no-referrer"
         />
         <h1 className="font-headline text-3xl md:text-4xl font-extrabold text-on-primary-container tracking-tighter mb-4">
