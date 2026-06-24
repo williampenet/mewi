@@ -78,7 +78,7 @@ const PROJECTS = [
     id: 'metro',
     title: 'Stations de métro',
     description: 'travail avec les étudiants de l\'école supérieure de design de Villefontaine sur le thème de la station de métro',
-    image: 'https://media.licdn.com/dms/image/v2/D4D22AQHCSoqRKya9xQ/feedshare-shrink_2048_1536/B4DZV1cM6PGkAo-/0/1741432082910?e=2147483647&v=beta&t=Qc2C8TuEKJ6VRPEduCerXyp-Ad6thUxM1W65EDGiJCc',
+    image: '/mewi-stations-metro-villefontaine.png',
     tag: 'projet en cours'
   }
 ];
